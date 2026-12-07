@@ -1,0 +1,31 @@
+# Render blueprint for the NIRNAY API (FastAPI). The website is on Netlify, which forwards /api here.
+# Free plan: sleeps after ~15 min idle (first request then takes ~1 min) and the disk is ephemeral,
+# so the SQLite demo database starts fresh on every deploy/restart.
+services:
+  - type: web
+    name: nirnay-hero-housing-api # must match the host in netlify.toml (nirnay-api.onrender.com is someone else's)
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt && python scripts/fetch_models.py
+    # the OCR worker runs alongside the API in the same instance (free plan has no background workers)
+    startCommand: sh -c "python -m app.worker & exec uvicorn app.asgi:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*'"
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.14.6
+      - key: NIRNAY_ENV
+        value: dev # keeps the demo sign-in and on-screen OTP helpers (fictional data only)
+      # 32-byte random keys generated once by Render (never committed)
+      - key: NIRNAY_DATA_KEY
+        generateValue: true
+      - key: NIRNAY_HMAC_KEY
+        generateValue: true
+      - key: NIRNAY_VAULT_KEY
+        generateValue: true
+      - key: NIRNAY_BLOB_KEY
+        generateValue: true
+      - key: NIRNAY_OCR_THREADS
+        value: "1"
+      - key: NIRNAY_MARKET_SEED_PER_LOCALITY
+        value: "150"

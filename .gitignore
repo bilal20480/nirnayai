@@ -1,0 +1,19 @@
+# secrets and local data never go to Git
+.env
+**/.env
+backend/data/
+backend/.venv/
+backend/models/*.onnx
+_bench/
+
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local Netlify folder
+.netlify
+
+# Office temp lock files
+~$*

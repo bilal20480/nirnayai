@@ -1,0 +1,206 @@
+{
+  "_note": "Simulated government / registry data for development and tests. Every person here is fictional. Real deployments replace the simulators with licensed providers (Protean OPV, a KUA/KYC partner, DigiLocker partner, CKYCRR).",
+  "people": [
+    {
+      "pan": "ABCPS1234K",
+      "pan_status": "E",
+      "aadhaar_seeded": "Y",
+      "name": "RAHUL SHARMA",
+      "dob": "1990-05-15",
+      "gender": "M",
+      "aadhaar": "234567890124",
+      "ckyc_no": "30012345678901",
+      "mobile": "9876543210",
+      "address": {
+        "line1": "Flat 402, Sunrise Towers, MG Road",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411001"
+      },
+      "photo": "tests/fixtures/faces/obama_a.jpg",
+      "finance": {
+        "employer": "INFOSYS LIMITED",
+        "employer_tan": "BLRI01234F",
+        "salary_net": 150000,
+        "salary_gross": 180000,
+        "bank": {
+          "fip": "HDFC-FIP",
+          "bank": "HDFC Bank",
+          "number": "50100234567890",
+          "ifsc": "HDFC0001234",
+          "type": "SAVINGS"
+        },
+        "emis": [
+          {
+            "lender": "HDFC Bank",
+            "type": "AUTO_LOAN",
+            "emi": 12000,
+            "sanctioned": 600000,
+            "outstanding": 300000,
+            "opened": "2023-04-10"
+          }
+        ],
+        "cards": [
+          {
+            "lender": "ICICI Bank",
+            "limit": 300000,
+            "outstanding": 45000,
+            "opened": "2019-08-01"
+          }
+        ],
+        "closed": [
+          {
+            "lender": "Bajaj Finance",
+            "type": "PERSONAL_LOAN",
+            "sanctioned": 200000,
+            "opened": "2021-01-15",
+            "closed": "2024-02-20",
+            "late_months_ago": 22
+          }
+        ],
+        "score": 782,
+        "enquiries": [
+          {
+            "days_ago": 40,
+            "member": "ICICI Bank",
+            "purpose": "CREDIT_CARD",
+            "amount": 200000
+          }
+        ]
+      }
+    },
+    {
+      "pan": "BQXPD5678M",
+      "pan_status": "E",
+      "aadhaar_seeded": "R",
+      "name": "ANITA DESAI",
+      "dob": "1985-02-02",
+      "gender": "F",
+      "aadhaar": null,
+      "ckyc_no": "30098765432109",
+      "mobile": "9123456780",
+      "address": {
+        "line1": "12 Lake View Road",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "pincode": "560001"
+      },
+      "photo": "tests/fixtures/faces/harris_a.jpg",
+      "finance": {
+        "employer": "DESAI TEXTILES",
+        "salary_net": 60000,
+        "salary_gross": 65000,
+        "bank": {
+          "fip": "SBI-FIP",
+          "bank": "State Bank of India",
+          "number": "38291047561",
+          "ifsc": "SBIN0001234",
+          "type": "CURRENT"
+        },
+        "emis": [
+          {
+            "lender": "Bajaj Finance",
+            "type": "PERSONAL_LOAN",
+            "emi": 18000,
+            "sanctioned": 500000,
+            "outstanding": 380000,
+            "opened": "2025-01-05",
+            "late_months_ago": 5,
+            "late_dpd": "090"
+          }
+        ],
+        "cards": [
+          {
+            "lender": "SBI Card",
+            "limit": 100000,
+            "outstanding": 96000,
+            "opened": "2020-03-01"
+          }
+        ],
+        "closed": [
+          {
+            "lender": "Small Finance Co",
+            "type": "CONSUMER_LOAN",
+            "sanctioned": 40000,
+            "opened": "2022-05-01",
+            "closed": "2023-09-01",
+            "written_off": true
+          }
+        ],
+        "score": 641,
+        "enquiries": [
+          {
+            "days_ago": 20,
+            "member": "Kotak Bank",
+            "purpose": "PERSONAL_LOAN",
+            "amount": 300000
+          },
+          {
+            "days_ago": 55,
+            "member": "Axis Bank",
+            "purpose": "PERSONAL_LOAN",
+            "amount": 200000
+          },
+          {
+            "days_ago": 80,
+            "member": "HDFC Bank",
+            "purpose": "CREDIT_CARD",
+            "amount": 100000
+          }
+        ]
+      }
+    },
+    {
+      "pan": "AAAPZ9999Z",
+      "pan_status": "X",
+      "name": "FAKE PERSON",
+      "dob": "1970-01-01"
+    },
+    {
+      "pan": "AAAPD1111D",
+      "pan_status": "ED",
+      "aadhaar_seeded": "Y",
+      "name": "DECEASED HOLDER",
+      "dob": "1950-01-01"
+    },
+    {
+      "pan": "BCDPM4321K",
+      "pan_status": "E",
+      "aadhaar_seeded": "Y",
+      "name": "VIKRAM MEHTA",
+      "dob": "1982-11-20",
+      "gender": "M",
+      "aadhaar": null,
+      "ckyc_no": "30055566677788",
+      "mobile": "9988776655",
+      "address": {
+        "line1": "Shop 4, Market Yard",
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411037"
+      },
+      "finance": {
+        "business": "MEHTA TRADERS",
+        "gstin": "27BCDPM4321K1ZM",
+        "monthly_turnover": 1800000,
+        "salary_net": 0,
+        "bank": {
+          "fip": "ICICI-FIP",
+          "bank": "ICICI Bank",
+          "number": "123405678901",
+          "ifsc": "ICIC0000123",
+          "type": "CURRENT"
+        },
+        "emis": [],
+        "cards": [],
+        "closed": [],
+        "score": 745,
+        "enquiries": [],
+        "late_filings": [
+          3,
+          7
+        ]
+      }
+    }
+  ]
+}
